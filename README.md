@@ -5,6 +5,7 @@
 I build AI-powered systems for real businesses and keep them running in production: WhatsApp AI assistants, management apps, websites and the integrations that connect them (Meta, WhatsApp, Google).
 
 🔨 Founder of **[Hola Bebop](https://holabebop.pages.dev)**, a custom software studio
+
 🌐 Spanish (native) · English (C1)
 
 ## What I've built
